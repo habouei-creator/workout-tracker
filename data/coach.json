@@ -73,7 +73,8 @@
         { "name": "Small brown rice", "kcal": 165, "protein_g": 3.5 },
         { "name": "100 g chicken thigh and raw salmon", "kcal": 180, "protein_g": 21 },
         { "name": "130 g bone-in chicken thigh", "kcal": 200, "protein_g": 23 },
-        { "name": "Choco Pie", "kcal": 140, "protein_g": 1.5 }
+        { "name": "Choco Pie", "kcal": 140, "protein_g": 1.5 },
+        { "label": "Dinner", "time": "19:00", "name": "Protein bar (57 Nutrition), Orgain shake 2 scoops, milk 250 ml", "kcal": 516, "protein_g": 55 }
       ]
     }
   ],
